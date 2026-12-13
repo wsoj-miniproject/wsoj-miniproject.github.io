@@ -1,6 +1,0 @@
-=== RINGKASAN STATISTIK CRYPTO (IDR) ===
-Waktu           : 2026-12-13_21-28
-Jumlah Koin     : 10
-Harga Tertinggi : Bitcoin (Rp 881980999)
-Harga Terendah  : TRON (Rp 5083)
-Rata-rata Harga : Rp 91980890
